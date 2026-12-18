@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>관리자 · 운명의 주사위</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,3 90.7,26.5 90.7,73.5 50,97 9.3,73.5 9.3,26.5' fill='%235e1f1a' stroke='%23b8892d' stroke-width='5'/%3E%3C/svg%3E"
+    />
+    <style>
+      html { background: #bfb6a3; }
+      html[data-theme='dark'] { background: #0e0c09; }
+    </style>
+    <script>
+      // 게임과 같은 테마(낮/촛불) 설정을 첫 그리기 전에 (깜빡임 방지)
+      (function () {
+        var root = document.documentElement;
+        try {
+          var s = JSON.parse(localStorage.getItem('trpg.settings.v1') || '{}') || {};
+          var t = s.theme;
+          var dark = t === 'dark' || (t !== 'light' && !!window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          root.setAttribute('data-theme', dark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="../assets/admin-DESxz1r-.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/format-BzNMVdZd.js">
+    <link rel="stylesheet" crossorigin href="../assets/format-CEF2vIJI.css">
+    <link rel="stylesheet" crossorigin href="../assets/admin-C-Bgp9Z5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>자바스크립트가 필요합니다.</noscript>
+  </body>
+</html>
